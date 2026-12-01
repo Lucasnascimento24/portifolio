@@ -1,0 +1,65 @@
+
+{
+    "pageTitle": "Lucas Nascimento | Portfólio",
+    "elements": {
+        "nav-home": "INÍCIO",
+        "nav-education": "FORMAÇÕES",
+        "nav-about": "PROJETOS",
+        "nav-contact": "CONTACTO",
+        "hero-greeting": "Olá, eu sou o Lucas",
+        "hero-role": "Full Stack Developer ",
+
+        "projects-title": "Projetos",
+        "projects-description": "Alguns projetos que desenvolvi durante a minha formação e experiência prática.",
+
+        "project-1-type": "PROJETO PROFISSIONAL",
+        "project-1-title": "Paiva IT",
+        "project-1-description": "Durante o meu estágio na Paiva IT, participei no desenvolvimento e na manutenção da plataforma web da CrediSegur. Trabalhei na implementação e melhoria de interfaces, organização de páginas e adaptação de componentes, contribuindo para a evolução da experiência de utilização da plataforma.",
+        "project-1-link": "Ver projeto",
+
+        "project-2-type": "PROJETO PESSOAL",
+        "project-2-title": "Aplicação Web",
+        "project-2-description": "Desenvolvimento e publicação do meu primeiro projeto web: um website institucional para um filmmaker profissional, criado para apresentar os seus serviços de fotografia e produção audiovisual, com um design minimalista e adaptado às necessidades do cliente.",
+        "project-2-link": "Ver projeto",
+
+        "project-3-type": "PROJETOS ACADÉMICOS",
+        "project-3-title": "Projetos académicos concluídos",
+        "project-3-description": "Desenvolvimento de dois websites institucionais para empresas dos setores da construção e da beleza, com foco na apresentação dos serviços e da identidade visual.",
+        "project-3-embratec": "Embratec: Construção",
+        "project-3-barber": "Barbearia +55: Cuidados pessoais e beleza",
+        "project-3-link": "Ver projeto",
+
+        "project-4-type": "PROJETO ACADÉMICO",
+        "project-4-title": "Java RPG",
+        "project-4-description": "Desenvolvimento de um jogo inspirado no universo de O Senhor dos Anéis. É um dos projetos mais desafiantes que estou a desenvolver atualmente, no qual aplico conceitos de programação orientada a objetos.",
+        "project-4-status": "Em desenvolvimento",
+
+    
+        "education-title": "Formações",
+        "education-description": "Percurso académico e formação técnica na área do desenvolvimento de software.",
+        "education-1-type": "FORMAÇÃO PROFISSIONAL",
+        "education-1-title": "Desenvolvimento e Administração de Sistemas Web",
+        "education-1-description": "Formação profissional presencial de 950 horas, com foco no desenvolvimento web, programação e administração de sistemas, incluindo estágio.",
+        "education-tag-web": "Desenvolvimento Web",
+        "education-tag-programming": "Programação",
+        "education-2-type": "FORMAÇÃO EM TECNOLOGIA",
+        "education-2-description": "Formação telepresencial orientada ao desenvolvimento de aplicações web, abrangendo tecnologias Front-End, Back-End e fundamentos de programação.",
+        "education-2-status": "Em curso",
+
+        "cv-download": "Descarregar CV :",
+
+        "languages-description": "Idiomas que fazem parte do meu percurso pessoal e profissional.",
+        "language-portuguese": "Português",
+        "language-portuguese-level": "Nativo",
+        "language-french": "Francês",
+        "language-french-level": "Em aprendizagem",
+        "language-english": "Inglês",
+        "language-english-level": "Profissional",
+
+        "contact-title": "Contacte-me:",
+
+        "footer-copyright": " Todos os direitos reservados ",
+        "footer-social-title": " | Siga as nossas redes sociais:"
+    },
+    "classes": {}
+}

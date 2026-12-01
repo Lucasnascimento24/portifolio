@@ -1,0 +1,65 @@
+
+{
+    "pageTitle": "Lucas Nascimento | Portfolio",
+    "elements": {
+        "nav-home": "HOME",
+        "nav-education": "EDUCATION",
+        "nav-about": "PROJECT",
+        "nav-contact": "CONTACT",
+        "hero-greeting": "Hello, I'm Lucas",
+        "hero-role": "Full Stack Web Developer",
+
+        "projects-title": "Projects",
+        "projects-description": "Some projects developed during my training and practical experience.",
+
+        "project-1-type": "PROFESSIONAL PROJECT",
+        "project-1-title": "Paiva IT",
+        "project-1-description": "During my internship at Paiva IT, I took part in the development and maintenance of the CrediSegur web platform. I worked on implementing and improving interfaces, organizing pages and adapting components, helping enhance the platform's user experience.",
+        "project-1-link": "View project",
+
+        "project-2-type": "PERSONAL PROJECT",
+        "project-2-title": "Web Application",
+        "project-2-description": "Development and launch of my first web project: an institutional website for a professional filmmaker, created to showcase photography and audiovisual production services through a minimalist design tailored to the client's needs.",
+        "project-2-link": "View project",
+
+        "project-3-type": "ACADEMIC PROJECTS",
+        "project-3-title": "Completed academic projects",
+        "project-3-description": "Development of two institutional websites for companies in the construction and beauty sectors, focusing on presenting their services and visual identity.",
+        "project-3-embratec": "Embratec: Construction",
+        "project-3-barber": "Barbearia +55: Personal care and beauty",
+        "project-3-link": "View project",
+
+        "project-4-type": "ACADEMIC PROJECT",
+        "project-4-title": "Java RPG",
+        "project-4-description": "Development of a game inspired by the world of The Lord of the Rings. It is one of the most challenging projects I am currently working on, applying object-oriented programming concepts.",
+        "project-4-status": "In development",
+
+
+        "education-title": "Education",
+        "education-description": "Academic background and technical training in software development.",
+        "education-1-type": "PROFESSIONAL TRAINING",
+        "education-1-title": "Web Systems Development and Administration",
+        "education-1-description": "A 950-hour, in-person professional training program focused on web development, programming and systems administration, including an internship.",
+        "education-tag-web": "Web Development",
+        "education-tag-programming": "Programming",
+        "education-2-type": "TECHNOLOGY TRAINING",
+        "education-2-description": "Remote instructor-led training focused on web application development, covering Front-End, Back-End technologies and programming fundamentals.",
+        "education-2-status": "In progress",
+
+        "cv-download": "Download CV :",
+
+        "languages-description": "Languages that are part of my personal and professional journey.",
+        "language-portuguese": "Portuguese",
+        "language-portuguese-level": "Native",
+        "language-french": "French",
+        "language-french-level": "Currently learning",
+        "language-english": "English",
+        "language-english-level": "Professional",
+
+        "contact-title": "Contact me:",
+
+        "footer-copyright": "All rights reserved ",
+        "footer-social-title": "| Follow us on social media:"
+    },
+    "classes": {}
+}

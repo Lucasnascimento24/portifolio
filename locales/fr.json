@@ -1,0 +1,65 @@
+
+{
+    "pageTitle": "Lucas Nascimento | Portfolio",
+    "elements": {
+        "nav-home": "ACCUEIL",
+        "nav-education": "FORMATIONS",
+        "nav-about": "PROJETS",
+        "nav-contact": "CONTACT",
+        "hero-greeting": "Bonjour, je suis Lucas",
+        "hero-role": "Développeur Web Full Stack ",
+
+        "projects-title": "Projets",
+        "projects-description": "Quelques projets réalisés au cours de ma formation et de mes expériences pratiques.",
+
+        "project-1-type": "PROJET PROFESSIONNEL",
+        "project-1-title": "Paiva IT",
+        "project-1-description": "Lors de mon stage chez Paiva IT, j'ai participé au développement et à la maintenance de la plateforme web de CrediSegur. J'ai travaillé sur la mise en place et l'amélioration des interfaces, l'organisation des pages et l'adaptation des composants, contribuant ainsi à l'amélioration de l'expérience utilisateur.",
+        "project-1-link": "Voir le projet",
+
+        "project-2-type": "PROJET PERSONNEL",
+        "project-2-title": "Application Web",
+        "project-2-description": "Développement et mise en ligne de mon premier projet web : un site institutionnel pour un professionnel de la réalisation vidéo, conçu pour présenter ses services de photographie et de production audiovisuelle, avec un design minimaliste adapté aux besoins du client.",
+        "project-2-link": "Voir le projet",
+
+        "project-3-type": "PROJETS ACADÉMIQUES",
+        "project-3-title": "Projets académiques réalisés",
+        "project-3-description": "Développement de deux sites institutionnels pour des entreprises des secteurs de la construction et de la beauté, avec pour objectif de présenter leurs services et leur identité visuelle.",
+        "project-3-embratec": "Embratec : Construction",
+        "project-3-barber": "Barbearia +55 : Soins personnels et beauté",
+        "project-3-link": "Voir le projet",
+
+        "project-4-type": "PROJET ACADÉMIQUE",
+        "project-4-title": "Java RPG",
+        "project-4-description": "Développement d'un jeu inspiré de l'univers du Seigneur des Anneaux. C'est l'un des projets les plus stimulants sur lesquels je travaille actuellement, dans lequel je mets en pratique les concepts de programmation orientée objet.",
+        "project-4-status": "En développement",
+
+     
+        "education-title": "Formations",
+        "education-description": "Parcours académique et formation technique dans le domaine du développement logiciel.",
+        "education-1-type": "FORMATION PROFESSIONNELLE",
+        "education-1-title": "Développement et administration de systèmes web",
+        "education-1-description": "Formation professionnelle en présentiel de 950 heures, axée sur le développement web, la programmation et l'administration de systèmes, avec un stage inclus.",
+        "education-tag-web": "Développement web",
+        "education-tag-programming": "Programmation",
+        "education-2-type": "FORMATION EN TECHNOLOGIE",
+        "education-2-description": "Formation à distance en visioconférence axée sur le développement d'applications web, couvrant les technologies Front-End, Back-End et les bases de la programmation.",
+        "education-2-status": "En cours",
+
+        "cv-download": "Télécharger mon CV :",
+
+        "languages-description": "Les langues qui font partie de mon parcours personnel et professionnel.",
+        "language-portuguese": "Portugais",
+        "language-portuguese-level": "Langue maternelle",
+        "language-french": "Français",
+        "language-french-level": "En apprentissage",
+        "language-english": "Anglais",
+        "language-english-level": "Professionnel",
+
+        "contact-title": "Me contacter :",
+
+        "footer-copyright": " Tous droits réservés ",
+        "footer-social-title": " |Suivez-nous sur les réseaux sociaux :"
+    },
+    "classes": {}
+}
